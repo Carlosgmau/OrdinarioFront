@@ -1,0 +1,18 @@
+.NavigatorContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
+
+.NavigatorLink {
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #3d3d3d;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.NavigatorLink:hover {
+    background-color: #ffffff;
+}

@@ -1,0 +1,44 @@
+.ItemCardLink {
+    text-decoration: none;
+    color: inherit;
+}
+
+.ItemCard {
+    display: flex;
+    flex-direction: row;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #949494;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+}
+
+.ItemCard:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ItemCard img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.ItemCardInfo {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ItemCardInfo h2 {
+    font-size: 1rem;
+    margin: 0;
+    color: #000000;
+}
+
+.ItemCardInfo p {
+    margin: 0;
+    color: #000000;
+    font-size: 0.85rem;
+}

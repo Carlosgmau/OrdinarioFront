@@ -1,0 +1,20 @@
+.FiltrosContainer {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.FiltroBtn {
+    padding: 8px 18px;
+    border: 1px solid #504d4d;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.FiltroBtn:hover {
+    background-color: #ffffff;
+}

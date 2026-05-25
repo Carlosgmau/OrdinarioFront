@@ -1,0 +1,55 @@
+.PaginadorContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.ArrowContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    transition: background-color 0.2s;
+}
+
+.ArrowContainer:hover {
+    background-color: #000000;
+}
+
+.ArrowContainer p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.PageNumber {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #ffffff;
+    border: 1px solid #635e5e;
+    color: #000000;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.PageNumber:hover {
+    background-color: #ffffff;
+}
+
+.PageActive {
+    background-color: #000003;
+    color: rgb(255, 255, 255);
+    border: none;
+}

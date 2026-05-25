@@ -1,0 +1,66 @@
+.DetailPageContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.BackButton {
+    align-self: flex-start;
+    padding: 8px 18px;
+    border: 1px solid #585353;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #bdbaba;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.BackButton:hover {
+    background-color: #ffffff;
+}
+
+.DetailCard {
+    display: flex;
+    gap: 32px;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #8d8181;
+    border-radius: 12px;
+}
+
+.DetailCard img {
+    width: 250px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.DetailInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #000000;
+}
+
+.DetailInfo h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.DetailInfo p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.DetailInfo span {
+    font-weight: bold;
+    color: #918e8e;
+    margin-right: 6px;
+}
+
+.Loading {
+    color: #353131;
+    text-align: center;
+    margin-top: 40px;
+}
